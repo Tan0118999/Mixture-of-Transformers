@@ -1,0 +1,18 @@
+# Training outputs
+*_output/
+*_cache/
+
+# Generated reports
+COMPARISON_REPORT.md
+VIVIDHA_REPORT.md
+
+# Python
+__pycache__/
+*.pyc
+
+# Large binaries
+*.deb
+
+# IDE
+.omo/
+.vscode/
